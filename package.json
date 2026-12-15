@@ -1,0 +1,15 @@
+{
+  "name": "aurelis",
+  "private": true,
+  "scripts": {
+    "dev": "node server.cjs",
+    "start": "node server.cjs",
+    "admin": "node admin.cjs",
+    "test": "node check.cjs",
+    "build": "node build.cjs"
+  },
+  "devDependencies": {
+    "vite": "5.4.21",
+    "typescript": "5.8.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "addressAr": "التجمع الخامس، شارع التسعين الشمالي، مبنى أوريليس، الدور الثاني، عيادة ٢٠٤ · عنوان افتراضي",
+  "addressEn": "North 90th Street, Aurelis Building, Level 2, Suite 204, New Cairo · Fictional address",
+  "hoursAr": "السبت إلى الخميس · ١٠ صباحًا – ٩ مساءً. الجمعة إجازة.",
+  "hoursEn": "Saturday to Thursday · 10 am – 9 pm. Closed Friday.",
+  "technologyAr": "في نموذج المركز بنستخدم المسح الرقمي لتسجيل شكل الأسنان، وتصوير الفك ثلاثي الأبعاد عند الحاجة للتخطيط، وكاميرا داخل الفم لشرح التفاصيل.",
+  "technologyEn": "The concept clinic features digital impressions, 3D jaw imaging when indicated for planning and an intraoral camera for patient education.",
+  "teamAr": "خمسة تخصصات تشترك في تخطيط الزيارة من الفحص حتى المتابعة.",
+  "teamEn": "Five specialties coordinate care from assessment to follow-up.",
+  "doctor0Ar": "تخطيط الزرعة من مكان التاج النهائي، مع اهتمام خاص بتناسق الأسنان الأمامية ودعم المضغ.",
+  "doctor0En": "Plans implant position around the final crown, with a focus on front-tooth aesthetics and chewing support.",
+  "doctor1Ar": "تعمل مع البالغين على ترتيب الأسنان وتحسين العضة باستخدام التقويم الثابت والقوالب الشفافة.",
+  "doctor1En": "Works with adults on alignment and bite using fixed braces and clear aligners.",
+  "doctor2Ar": "يركّز على ترميم الحواف المكسورة واختيار لون الحشو بما يناسب شفافية السن الطبيعية.",
+  "doctor2En": "Focuses on chipped edges and matching restoration colour to natural translucency.",
+  "doctor3Ar": "تبدأ بتحديد مصدر الألم، ثم تشرح خيارات الحفاظ على السن وخطوات العلاج والمتابعة.",
+  "doctor3En": "Identifies the source of pain and explains tooth preservation, treatment and follow-up.",
+  "doctor4Ar": "تهتم بتناسق الحواف ودرجات اللون مع حركة الشفاه في الكلام والابتسامة.",
+  "doctor4En": "Considers tooth contours and shade alongside lip movement when speaking and smiling."
+}
